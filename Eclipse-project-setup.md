@@ -1,6 +1,6 @@
 # Eclipse project setup (work in progress)
 
-## Prerequirements:
+## Pre Requirements:
 * Eclipse IDE (tested on Eclipse Mars.2 )
 * Java 8
 * WildFly server  min. 8.2.0 Final ( http://wildfly.org/downloads/ )
